@@ -1,6 +1,6 @@
 BIENVENIDO AL REPOSITORIO DE KLEANIMALS
 
-# _Especificación de requisitos de software:
+# Especificación de requisitos de software:
 ## [IEEE 830 Hogar de Huellas.pdf](https://github.com/user-attachments/files/17252193/IEEE.830.Hogar.de.Huellas.pdf)
 
 # Matriz de Trazabilidad de Requisitos:
