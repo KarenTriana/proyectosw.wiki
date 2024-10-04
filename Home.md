@@ -9,3 +9,5 @@ BIENVENIDO AL REPOSITORIO DE KLEANIMALS
 # [CASOS DE USO Y DIAGRAMA DE FLUJO HOGAR DE HUELLAS.pdf](https://github.com/user-attachments/files/17252198/CASOS.DE.USO.Y.DIAGRAMA.DE.FLUJO.HOGAR.DE.HUELLAS.pdf)
 
 # [HOGAR DE HUELLAS Arquitectura de Kleanimals.pdf](https://github.com/user-attachments/files/17252214/HOGAR.DE.HUELLAS.Arquitectura.de.Kleanimals.pdf)
+
+# [Cronograma Plan de Software.pdf](https://github.com/user-attachments/files/17252247/Cronograma.Plan.de.Software.pdf)
