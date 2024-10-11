@@ -17,3 +17,13 @@ BIENVENIDO AL REPOSITORIO DE KLEANIMALS
 
 # Cronograma Plan de Software:
 ## [Cronograma Plan de Software.pdf](https://github.com/user-attachments/files/17252247/Cronograma.Plan.de.Software.pdf)
+
+#Requerimientos de Software y Hardware
+##[Requerimientos de software y hardware.pdf](https://github.com/user-attachments/files/17345491/Requerimientos.de.software.y.hardware.pdf)
+
+#Mockups:
+##[ENLACE COMPARTIDO DE DISEÑO EN FIGMA.pdf](https://github.com/user-attachments/files/17345496/ENLACE.COMPARTIDO.DE.DISENO.EN.FIGMA.pdf)
+
+#Arquitectura de Software:
+##[Arquitectura de Software de Kleanimals.pdf](https://github.com/user-attachments/files/17345505/Arquitectura.de.Software.de.Kleanimals.pdf)
+
