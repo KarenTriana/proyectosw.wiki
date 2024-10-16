@@ -1,5 +1,8 @@
 BIENVENIDO AL REPOSITORIO DE KLEANIMALS
 
+# Trello:
+## https://trello.com/w/proyectosoftwares
+
 # Especificación de requisitos de software:
 ## [IEEE 830 Hogar de Huellas.pdf](https://github.com/user-attachments/files/17252193/IEEE.830.Hogar.de.Huellas.pdf)
 
