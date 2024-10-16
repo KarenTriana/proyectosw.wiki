@@ -9,7 +9,7 @@ BIENVENIDO AL REPOSITORIO DE KLEANIMALS
 # Matriz de Trazabilidad de Requisitos:
 ## [HOGAR DE HUELLAS Matriz de Trazabilidad de Requisitos Proy CRM ADI 2024 A.xlsx](https://github.com/user-attachments/files/17252194/HOGAR.DE.HUELLAS.Matriz.de.Trazabilidad.de.Requisitos.Proy.CRM.ADI.2024.A.xlsx)
 
-# Matriz de Trazabilidad de Requisitos:
+#  Plan de Pruebas de Software:
 ## [HOGAR DE HUELLAS  Plan de Pruebas de Software (1).pdf](https://github.com/user-attachments/files/17252196/HOGAR.DE.HUELLAS.Plan.de.Pruebas.de.Software.1.pdf)
 
 # Casos de Uso Y Diagrama de Flujo:
