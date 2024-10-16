@@ -12,6 +12,10 @@ BIENVENIDO AL REPOSITORIO DE KLEANIMALS
 #  Plan de Pruebas de Software:
 ## [HOGAR DE HUELLAS  Plan de Pruebas de Software (1).pdf](https://github.com/user-attachments/files/17252196/HOGAR.DE.HUELLAS.Plan.de.Pruebas.de.Software.1.pdf)
 
+# Requerimientos Funcionales y No Funcionales
+## [HOGAR DE HUELLAS Requisitos funcionales y no funcionales.pdf](https://github.com/user-attachments/files/17404181/HOGAR.DE.HUELLAS.Requisitos.funcionales.y.no.funcionales.pdf)
+
+
 # Casos de Uso Y Diagrama de Flujo:
 ## [CASOS DE USO Y DIAGRAMA DE FLUJO HOGAR DE HUELLAS.pdf](https://github.com/user-attachments/files/17252198/CASOS.DE.USO.Y.DIAGRAMA.DE.FLUJO.HOGAR.DE.HUELLAS.pdf)
 
